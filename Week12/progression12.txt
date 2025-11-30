@@ -1,0 +1,12 @@
+1.DOM Manipulation
+ฝึกการใช้ Method ต่างๆ เพื่อเข้าถึงและเลือก Element ใน HTML/DOM
+document.getElementById()
+document.querySelector() 
+document.querySelectorAll()
+
+ใช้งาน Template Literals (Backticks ``) เช่น ${q.data} เพื่อสร้าง String ที่รวมค่าตัวแปรเข้ากับข้อความอย่างง่าย
+
+2.Logical Operator
+|| เป็น Operator ที่ใช้ประเมินค่าจากซ้ายไปขวา
+หาก Operand ด้านซ้ายถูกประเมินค่าเป็น Falsy Value (เช่น null, undefined, 0, '', false) 
+Operator จะทำการประเมินและส่งคืน ค่าของ Operand ด้านขวา

@@ -1,0 +1,17 @@
+Week 11
+เข้าใจการทำงานแบบ Asynchronous ผ่าน async และ await ที่มาคู่กัน (await คือการรอจนกว่า Promise จะเสร็จ) 
+รวมถึงสถานะของ Promises (Pending, Fulfilled, Rejected) 
+
+Week 12
+ฝึกการจัดการ DOM (เช่น getElementById, querySelector) และทำความเข้าใจการทำงานของ ||
+
+Week 13
+การจัดการ Authentication ด้วย Keycloak และการสร้าง Wrapper Function api() เพื่อเรียกใช้ fetch โดยมีการส่ง 
+Authorization Token ทุกครั้ง รวมถึงฟังก์ชัน loadStatus() ที่รับผิดชอบการดึงข้อมูลเริ่มต้น
+
+Week 14
+การจัดการ Date Time Formatting โดยใช้ .toLocaleString() และ Time Zone ของผู้ใช้ 
+
+Week 15
+การดำเนินการ CRUD Operations ที่เหลือ ได้แก่ Create (POST), Update (PUT), และ Delete (DELETE) ผ่าน API 
+และการสร้าง Modal Dialog showDialog() 

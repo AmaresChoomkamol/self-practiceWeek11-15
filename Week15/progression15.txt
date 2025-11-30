@@ -1,0 +1,8 @@
+1.CRUD
+ใช้ HTTP Method ในการจัดการข้อมูล
+Create (C): declarePlan() ใช้ POST
+Update (U): changePlan() ใช้ PUT
+Delete (D): confirmCancel() ใช้ DELETE
+
+2.Modal Dialog
+ใช้ฟังก์ชัน showDialog() เพื่อแสดงข้อความและควบคุม <dialog> element โดยรองรับโหมด alert และ confirm 

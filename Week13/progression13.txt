@@ -1,0 +1,5 @@
+1.Authentication (Keycloak)
+ใช้ Library keycloak-js ในการกำหนดค่า (url, realm, clientId) และใช้ keycloak.init({ onLoad: "login-required" }) เพื่อจัดการการเข้าสู่ระบบและบังคับให้ผู้ใช้ต้อง Logged-in ก่อนใช้งาน
+
+2.การติดต่อ API พร้อม Authorization
+สร้าง Wrapper Function ชื่อ api() เพื่อจัดการการเรียก fetch โดยมีการเพิ่ม Authorization: Bearer ${keycloak.token} ใน HTTP Header ทุกครั้ง เพื่อส่ง Token ไปรับรองตัวตนกับ Backend Server

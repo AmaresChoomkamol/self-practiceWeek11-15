@@ -1,0 +1,3 @@
+1.Date Time Formatting 
+การจัดการ Time Zone ใช้ Intl.DateTimeFormat().resolvedOptions().timeZone เพื่อดึง Time Zone ปัจจุบันของผู้ใช้
+การจัดรูปแบบ ใช้ new Date(dateString).toLocaleString() เพื่อจัดรูปแบบวันที่และเวลาตามภาษา (en-GB) และ Time Zone ที่ระบุ ซึ่งรองรับการแสดงผลทั้งวันที่, เวลา, และ Time Zone ของผู้ใช้
